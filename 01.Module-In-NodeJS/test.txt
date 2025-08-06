@@ -1,0 +1,17 @@
+I am NaN
+I am NaN
+I am NaN
+I am NaN
+I am NaN
+I am 4
+I am 4
+I am 4
+I am 3
+I am 5
+I am 5
+I am 2
+I am 6
+I am 6
+I am 1
+I am 2
+I am 1
